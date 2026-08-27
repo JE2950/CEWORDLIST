@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mr J Easton — Latin Vocabulary CE Reference</title>
+<title>Latin, made clearer. — Mr J Easton</title>
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Crimson+Pro:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -1752,6 +1752,320 @@
   .res-placeholder { font-size: 0.82rem; color: var(--ink-faint, #8b7d5a); font-style: italic; }
   .res-intro { margin-bottom: 20px; }
 </style>
+<style id="professional-polish">
+  :root {
+    --parchment: #f7f3ea;
+    --parchment-dark: #eee8dc;
+    --paper: #fffdf8;
+    --paper-dark: #f0eadf;
+    --ink: #153638;
+    --ink-light: #21494b;
+    --ink-faint: #6f7f7d;
+    --red: #b85c45;
+    --gold: #a66b39;
+    --gold-light: #d2a46c;
+    --border: #d8d2c5;
+    --tag-bg: #edf2ef;
+    --l1: #2d7552;
+    --l2: #2e6584;
+    --l3: #a44e3d;
+    --shadow: rgba(21, 54, 56, 0.12);
+  }
+
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--parchment);
+    background-image:
+      radial-gradient(circle at 5% 0%, rgba(184, 92, 69, 0.08), transparent 30rem),
+      linear-gradient(rgba(255,255,255,0.28) 1px, transparent 1px);
+    background-size: auto, 100% 42px;
+    color: var(--ink);
+    font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    letter-spacing: -0.01em;
+  }
+
+  button, input, select, textarea { font: inherit; }
+  button, a { -webkit-tap-highlight-color: transparent; }
+  :focus-visible { outline: 3px solid rgba(184, 92, 69, 0.38); outline-offset: 2px; }
+
+  .ce-toggle-bar {
+    position: static;
+    padding: 10px clamp(20px, 4vw, 58px);
+    min-height: 52px;
+    background: #f0eadf;
+    border: 0;
+    border-bottom: 1px solid var(--border);
+    color: var(--ink);
+    box-shadow: none;
+    gap: 14px;
+  }
+  .ce-toggle-label {
+    font-family: Inter, ui-sans-serif, sans-serif;
+    font-size: 0.72rem;
+    font-weight: 750;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+  }
+  .ce-btn-group {
+    border: 1px solid #c9c3b7;
+    border-radius: 999px;
+    padding: 3px;
+    background: rgba(255,255,255,0.6);
+  }
+  .ce-btn {
+    padding: 6px 14px;
+    border: 0 !important;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--ink-faint);
+    font-family: Inter, ui-sans-serif, sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+  .ce-btn:hover { background: #e5ded1; color: var(--ink); }
+  .ce-btn.active { background: var(--ink); color: #fffaf0; box-shadow: 0 3px 8px rgba(21,54,56,0.18); }
+  .ce-filter-note { margin-left: auto; font-size: 0.78rem; color: var(--ink-faint); }
+
+  header {
+    position: static;
+    padding: clamp(34px, 5vw, 62px) clamp(20px, 5vw, 72px) 28px;
+    gap: 30px;
+    background:
+      radial-gradient(circle at 88% 15%, rgba(210,164,108,0.15), transparent 26rem),
+      var(--ink);
+    color: #fffaf0;
+    box-shadow: none;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+  .header-top { align-items: flex-end; gap: 26px; }
+  h1 {
+    max-width: 780px;
+    color: #fffaf0;
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    font-size: clamp(2.7rem, 6vw, 5rem);
+    font-weight: 500;
+    line-height: 0.98;
+    letter-spacing: -0.045em;
+  }
+  h1::before {
+    content: "Common Entrance Latin  ·  CE Levels 1–3";
+    display: block;
+    margin-bottom: 15px;
+    color: var(--gold-light);
+    font-family: Inter, ui-sans-serif, sans-serif;
+    font-size: clamp(0.7rem, 1vw, 0.78rem);
+    font-weight: 750;
+    line-height: 1.3;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+  }
+  h1 em { color: #e6b477; font-weight: 400; }
+  .subtitle {
+    max-width: 620px;
+    margin-top: 14px;
+    color: rgba(255,250,240,0.7);
+    font-size: clamp(0.92rem, 1.5vw, 1.05rem);
+    font-style: normal;
+    line-height: 1.55;
+    letter-spacing: 0;
+  }
+  .header-actions { align-self: flex-start; gap: 10px; }
+  .admin-btn {
+    min-height: 42px;
+    padding: 9px 16px;
+    border: 1px solid rgba(255,250,240,0.24);
+    border-radius: 999px;
+    color: #fffaf0;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+  .admin-btn:hover { border-color: var(--gold-light); background: rgba(255,255,255,0.07); color: #fffaf0; }
+  .admin-btn.active { background: var(--red); border-color: var(--red); color: white; }
+
+  .controls {
+    display: grid;
+    grid-template-columns: minmax(240px, 1fr) minmax(180px, 240px) minmax(130px, 165px) auto auto;
+    width: 100%;
+    padding: 10px;
+    gap: 8px;
+    align-items: center;
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 15px;
+    background: rgba(255,255,255,0.07);
+    backdrop-filter: blur(10px);
+  }
+  .search-wrap { min-width: 0; max-width: none; }
+  input[type="text"], select, .type-filter-btn {
+    min-height: 44px;
+    border: 1px solid rgba(255,250,240,0.16);
+    border-radius: 9px;
+    background-color: rgba(255,255,255,0.08);
+    color: #fffaf0;
+    box-shadow: none;
+  }
+  input[type="text"] { padding: 9px 13px 9px 38px; font-size: 0.92rem; }
+  input[type="text"]::placeholder { color: rgba(255,250,240,0.5); }
+  input[type="text"]:focus, select:focus, .type-filter-btn:focus { border-color: var(--gold-light); }
+  .type-filter-btn { width: 100%; padding: 9px 12px; font-size: 0.83rem; }
+  select { width: 100%; padding: 9px 34px 9px 12px; font-size: 0.83rem; }
+  select option { background: var(--ink); }
+  .stat-pill { margin: 0 8px; color: rgba(255,250,240,0.65); font-size: 0.78rem; font-style: normal; }
+  #ppToggleBtn {
+    min-height: 38px !important;
+    padding: 7px 12px !important;
+    border-color: rgba(255,250,240,0.18) !important;
+    border-radius: 999px !important;
+    background: transparent !important;
+    color: rgba(255,250,240,0.78) !important;
+  }
+  .type-filter-panel {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: #fffdf8;
+    box-shadow: 0 18px 55px rgba(21,54,56,0.22);
+  }
+
+  .tab-bar {
+    position: sticky;
+    top: 0;
+    z-index: 90;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border-bottom: 1px solid var(--border);
+    background: rgba(247,243,234,0.92);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 24px rgba(21,54,56,0.06);
+  }
+  .tab-btn {
+    padding: 9px 17px;
+    border: 0;
+    border-radius: 999px;
+    color: var(--ink-faint);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+  }
+  .tab-btn:hover { background: #ebe5d9; color: var(--ink); }
+  .tab-btn.active { background: var(--ink); color: #fffaf0; box-shadow: 0 4px 12px rgba(21,54,56,0.18); }
+
+  .active-filters { max-width: 1440px; margin: 16px auto -6px; padding: 0 24px; }
+  main { max-width: 1440px; padding: 28px clamp(16px, 4vw, 54px) 72px; }
+  .table-wrap {
+    overflow: hidden auto;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 20px 55px rgba(21,54,56,0.09);
+  }
+  table { background: rgba(255,253,248,0.96); font-size: 0.92rem; }
+  thead tr { background: var(--ink); }
+  th {
+    padding: 14px 16px;
+    color: #fffaf0;
+    font-family: Inter, ui-sans-serif, sans-serif;
+    font-size: 0.69rem;
+    font-weight: 750;
+    letter-spacing: 0.11em;
+  }
+  th:hover { background: #21494b; }
+  th.sorted { color: #f0c088; }
+  td { padding: 13px 16px; line-height: 1.5; }
+  tbody tr { border-color: #e9e3d8; }
+  tbody tr:hover { background: #f5efe5; }
+  .td-latin, .lat, .gram-table .lat {
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  }
+  .td-latin { font-size: 1.07rem; font-weight: 600; }
+  .level-badge, .tag { border-radius: 999px; font-family: Inter, ui-sans-serif, sans-serif; font-weight: 700; }
+
+  .gram-section { margin-bottom: 38px; }
+  .gram-section-title {
+    margin: 0 0 16px;
+    padding: 0;
+    border: 0;
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    font-size: clamp(1.55rem, 2.4vw, 2.15rem);
+    letter-spacing: -0.025em;
+  }
+  .gram-section-title span { color: var(--ink-faint); font-family: Inter, ui-sans-serif, sans-serif; font-size: 0.78rem; letter-spacing: 0.02em; }
+  .gram-grid { gap: 16px; }
+  .gram-table-wrap, .res-card {
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    background: rgba(255,253,248,0.94);
+    box-shadow: 0 12px 36px rgba(21,54,56,0.07);
+    overflow: hidden;
+  }
+  .gram-table-wrap h4 {
+    margin: 0;
+    padding: 16px 18px 13px;
+    border-bottom: 1px solid #e6dfd4;
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    font-size: 1.04rem;
+  }
+  .gram-table-wrap table { border-radius: 0; box-shadow: none; }
+  .gram-note { margin: 0; padding: 13px 18px 16px; border-top: 1px solid #ece6dc; background: #f8f3ea; color: var(--ink-faint); }
+
+  .res-intro h2 {
+    color: var(--ink) !important;
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
+    font-size: clamp(1.9rem, 3vw, 2.6rem) !important;
+    letter-spacing: -0.03em;
+  }
+  .res-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .res-card { padding: 22px; transition: transform 0.18s ease, box-shadow 0.18s ease; }
+  .res-card:hover { transform: translateY(-3px); box-shadow: 0 18px 44px rgba(21,54,56,0.11); }
+  .res-card-body h3 { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-size: 1.15rem; }
+  .res-link { border-radius: 999px; background: var(--ink); color: white; }
+
+  .modal-overlay, .tr-overlay { backdrop-filter: blur(8px); background: rgba(11,34,35,0.72); }
+  .modal, .tr-modal, .form-panel {
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background: #fffdf8;
+    box-shadow: 0 28px 80px rgba(6,28,29,0.28);
+  }
+  .modal h3, .tr-header h3, .form-panel h2 { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+
+  @media (max-width: 920px) {
+    header { padding-inline: 24px; }
+    .header-top { align-items: flex-start; flex-direction: column; }
+    .header-actions { align-self: auto; }
+    .controls { grid-template-columns: 1fr 1fr; }
+    .search-wrap { grid-column: 1 / -1; }
+    .stat-pill { margin: 0; }
+    .res-grid { grid-template-columns: 1fr; }
+  }
+
+  @media (max-width: 620px) {
+    .ce-toggle-bar { padding: 9px 14px; align-items: flex-start; }
+    .ce-filter-note { display: none; }
+    .ce-btn { padding: 6px 10px; }
+    header { padding: 32px 16px 20px; gap: 22px; }
+    h1 { font-size: clamp(2.45rem, 13vw, 3.6rem); }
+    .header-actions { width: 100%; }
+    .admin-btn { flex: 1; }
+    .controls { grid-template-columns: 1fr; }
+    .search-wrap { grid-column: auto; }
+    .stat-pill { display: none; }
+    .tab-bar { justify-content: flex-start; overflow-x: auto; padding-inline: 12px; }
+    .tab-btn { white-space: nowrap; }
+    main { padding: 20px 12px 50px; }
+    .table-wrap { border-radius: 12px; }
+    th, td { padding-inline: 12px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
+  }
+</style>
 </head>
 <body>
 <div class="ce-toggle-bar" id="ceToggleBar">
@@ -1828,12 +2142,12 @@
 <header>
   <div class="header-top">
     <div>
-      <h1>Latin <em>Vocabulary</em></h1>
-      <div class="subtitle">Mr J Easton &mdash; Common Entrance Reference &mdash; Levels 1–3</div>
+      <h1>Latin, <em>made clearer.</em></h1>
+      <div class="subtitle">Vocabulary, grammar tables and revision resources curated by Mr J Easton.</div>
     </div>
     <div class="header-actions">
-      <button class="admin-btn" onclick="switchTab('resources')">📎 Resources</button>
-      <button class="admin-btn" id="adminToggle" onclick="promptAdmin()">✎ Edit</button>
+      <button class="admin-btn" onclick="switchTab('resources')">Resources</button>
+      <button class="admin-btn" id="adminToggle" onclick="promptAdmin()">Editor access</button>
     </div>
   </div>
   <div class="controls">
@@ -1868,9 +2182,9 @@
 </header>
 
 <div class="tab-bar">
-  <button class="tab-btn active" onclick="switchTab('vocab')">📖 Vocabulary</button>
-  <button class="tab-btn" onclick="switchTab('grammar')">📐 Grammar Tables</button>
-  <button class="tab-btn" onclick="switchTab('resources')">📎 Resources</button>
+  <button class="tab-btn active" onclick="switchTab('vocab')">Vocabulary</button>
+  <button class="tab-btn" onclick="switchTab('grammar')">Grammar tables</button>
+  <button class="tab-btn" onclick="switchTab('resources')">Resources</button>
 </div>
 
 <div class="active-filters" id="activeFilters"></div>
@@ -2271,59 +2585,6 @@
         <p class="gram-note">Passive endings: -r, -ris, -tur, -mur, -mini, -ntur replace active endings.</p>
       </div>
 
-      <div class="gram-table-wrap wide" data-ce-min="3">
-        <h4>Present Subjunctive <em style="font-size:0.8rem;color:var(--ink-faint)">(ut/ne purpose clauses &amp; indirect commands — L3)</em></h4>
-        <table class="gram-table">
-          <thead><tr><th></th><th class="c">1st<br><em style="font-weight:400;font-style:italic">amem</em></th><th class="c">2nd<br><em style="font-weight:400;font-style:italic">moneam</em></th><th class="c">3rd<br><em style="font-weight:400;font-style:italic">regam</em></th><th class="c">4th<br><em style="font-weight:400;font-style:italic">audiam</em></th><th class="c">Mixed<br><em style="font-weight:400;font-style:italic">capiam</em></th></tr></thead>
-          <tbody>
-            <tr><td class="lbl">1sg</td><td class="lat c">am<b>em</b></td><td class="lat c">mone<b>am</b></td><td class="lat c">reg<b>am</b></td><td class="lat c">audi<b>am</b></td><td class="lat c">capi<b>am</b></td></tr>
-            <tr><td class="lbl">2sg</td><td class="lat c">am<b>es</b></td><td class="lat c">mone<b>as</b></td><td class="lat c">reg<b>as</b></td><td class="lat c">audi<b>as</b></td><td class="lat c">capi<b>as</b></td></tr>
-            <tr><td class="lbl">3sg</td><td class="lat c">am<b>et</b></td><td class="lat c">mone<b>at</b></td><td class="lat c">reg<b>at</b></td><td class="lat c">audi<b>at</b></td><td class="lat c">capi<b>at</b></td></tr>
-            <tr><td class="lbl">1pl</td><td class="lat c">am<b>emus</b></td><td class="lat c">mone<b>amus</b></td><td class="lat c">reg<b>amus</b></td><td class="lat c">audi<b>amus</b></td><td class="lat c">capi<b>amus</b></td></tr>
-            <tr><td class="lbl">2pl</td><td class="lat c">am<b>etis</b></td><td class="lat c">mone<b>atis</b></td><td class="lat c">reg<b>atis</b></td><td class="lat c">audi<b>atis</b></td><td class="lat c">capi<b>atis</b></td></tr>
-            <tr><td class="lbl">3pl</td><td class="lat c">am<b>ent</b></td><td class="lat c">mone<b>ant</b></td><td class="lat c">reg<b>ant</b></td><td class="lat c">audi<b>ant</b></td><td class="lat c">capi<b>ant</b></td></tr>
-          </tbody>
-        </table>
-        <p class="gram-note">1st conjugation: stem vowel <strong>-ā-</strong> becomes <strong>-ē-</strong> (amo → amem). All others: insert <strong>-a-</strong> before endings (moneo → moneam; rego → regam). Used after <em>ut</em> (so that), <em>ne</em> (so that not), and <em>cum</em> (when / since).</p>
-      </div>
-
-    </div>
-  </div>
-
-  <!-- PARTICIPLES -->
-  <div class="gram-section" data-ce-min="2">
-    <div class="gram-section-title">Participles <span>verbal adjectives — agree with the noun they describe</span></div>
-    <div class="gram-grid">
-
-      <div class="gram-table-wrap wide">
-        <h4>Perfect Passive Participle <em style="font-size:0.8rem;color:var(--ink-faint)">(amatus, -a, -um — having been loved)</em></h4>
-        <table class="gram-table">
-          <thead><tr><th>Conjugation</th><th>Verb</th><th>PPP (masc.)</th><th>PPP (fem.)</th><th>PPP (neut.)</th><th>Meaning</th></tr></thead>
-          <tbody>
-            <tr><td class="nt">1st</td><td class="lat">amo</td><td class="lat">amatus</td><td class="lat">amata</td><td class="lat">amatum</td><td class="nt">having been loved</td></tr>
-            <tr><td class="nt">2nd</td><td class="lat">moneo</td><td class="lat">monitus</td><td class="lat">monita</td><td class="lat">monitum</td><td class="nt">having been warned</td></tr>
-            <tr><td class="nt">3rd</td><td class="lat">duco</td><td class="lat">ductus</td><td class="lat">ducta</td><td class="lat">ductum</td><td class="nt">having been led</td></tr>
-            <tr><td class="nt">4th</td><td class="lat">audio</td><td class="lat">auditus</td><td class="lat">audita</td><td class="lat">auditum</td><td class="nt">having been heard</td></tr>
-          </tbody>
-        </table>
-        <p class="gram-note">The PPP is the <strong>4th principal part</strong> — always learn it. Declines exactly like <strong>bonus, -a, -um</strong> and must agree with its noun in case, number and gender. E.g. <em>miles captus</em> = the captured soldier; <em>reginam captam vidi</em> = I saw the captured queen.</p>
-      </div>
-
-      <div class="gram-table-wrap wide" data-ce-min="3">
-        <h4>Present Active Participle <em style="font-size:0.8rem;color:var(--ink-faint)">(amans, amantis — loving)</em></h4>
-        <table class="gram-table">
-          <thead><tr><th>Case</th><th class="c">M/F sg</th><th class="c">N sg</th><th class="c">M/F pl</th><th class="c">N pl</th></tr></thead>
-          <tbody>
-            <tr><td class="lbl">Nom./Voc.</td><td class="lat c">amans</td><td class="lat c">amans</td><td class="lat c">amant<b>es</b></td><td class="lat c">amant<b>ia</b></td></tr>
-            <tr><td class="lbl">Accusative</td><td class="lat c">amant<b>em</b></td><td class="lat c">amans</td><td class="lat c">amant<b>es</b></td><td class="lat c">amant<b>ia</b></td></tr>
-            <tr><td class="lbl">Genitive</td><td class="lat c">amant<b>is</b></td><td class="lat c">amant<b>is</b></td><td class="lat c">amant<b>ium</b></td><td class="lat c">amant<b>ium</b></td></tr>
-            <tr><td class="lbl">Dative</td><td class="lat c">amant<b>i</b></td><td class="lat c">amant<b>i</b></td><td class="lat c">amant<b>ibus</b></td><td class="lat c">amant<b>ibus</b></td></tr>
-            <tr><td class="lbl">Ablative</td><td class="lat c">amant<b>e</b></td><td class="lat c">amant<b>e</b></td><td class="lat c">amant<b>ibus</b></td><td class="lat c">amant<b>ibus</b></td></tr>
-          </tbody>
-        </table>
-        <p class="gram-note">Formed from present stem + <strong>-ns/-ntis</strong> (1st: -ans/-antis; 2nd–mixed: -ens/-entis). Declines like a 3rd declension adjective. E.g. <em>miles currens</em> = the running soldier; <em>puellam ridentem vidi</em> = I saw the laughing girl.</p>
-      </div>
-
     </div>
   </div>
 
@@ -2516,32 +2777,6 @@
             <tr><td class="lbl">pl.</td><td class="lat" colspan="4">nolite amare! — don't love! (pl.)</td></tr>
           </tbody>
         </table>
-      </div>
-
-      <div class="gram-table-wrap wide" data-ce-min="2">
-        <h4>Indirect Statement — Accusative + Infinitive</h4>
-        <table class="gram-table">
-          <thead><tr><th>Infinitive</th><th>Formed from</th><th>Meaning</th><th>Example</th></tr></thead>
-          <tbody>
-            <tr><td class="lat">amare</td><td class="nt">pres. stem + -re</td><td class="nt">action same time as main verb</td><td class="lat wrap">dicit reginam dormire</td></tr>
-            <tr><td class="lat">amavisse</td><td class="nt">perf. stem + -isse</td><td class="nt">action before main verb</td><td class="lat wrap">dixit milites pugnasse</td></tr>
-            <tr><td class="lat">amatum esse</td><td class="nt">PPP + esse</td><td class="nt">passive sense</td><td class="lat wrap">credit reginam captam esse</td></tr>
-          </tbody>
-        </table>
-        <p class="gram-note">Used after verbs of saying, thinking, knowing, believing (<em>dico, puto, scio, credo</em> etc.). The <strong>subject</strong> of the infinitive goes into the <strong>accusative</strong>. E.g. <em>dicit reginam dormire</em> = he says that the queen is sleeping; <em>credit milites vicisse</em> = he believes that the soldiers won.</p>
-      </div>
-
-      <div class="gram-table-wrap wide" data-ce-min="2">
-        <h4>Ablative Absolute</h4>
-        <table class="gram-table">
-          <thead><tr><th>Latin</th><th>Translation</th></tr></thead>
-          <tbody>
-            <tr><td class="lat wrap">militibus discessis, dux constituit...</td><td class="nt">With the soldiers having departed / When the soldiers had departed, the leader decided…</td></tr>
-            <tr><td class="lat wrap">hostibus visis, milites fugerunt.</td><td class="nt">With the enemy having been seen / When the enemy had been seen, the soldiers fled.</td></tr>
-            <tr><td class="lat wrap">rege mortuo, cives laeti erant.</td><td class="nt">With the king dead / Since the king was dead, the citizens were happy.</td></tr>
-          </tbody>
-        </table>
-        <p class="gram-note">Noun + participle (or adjective), both in the <strong>ablative</strong>, standing apart from the main clause. Translate as "with X having been —ed", "when X had —ed", or "since X was —". The noun must not be the subject or object of the main verb.</p>
       </div>
 
     </div>
