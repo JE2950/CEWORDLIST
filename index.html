@@ -2322,6 +2322,15 @@ tbody tr:hover{background:color-mix(in srgb,var(--accent) 5%,var(--surface)) !im
 .res-card-body h3{font-size:21px !important;font-weight:600 !important;letter-spacing:-.025em !important;color:var(--text) !important}
 .res-card-body p,.res-placeholder{color:var(--text-2) !important;font-style:normal !important}
 .res-link{border-radius:999px !important;background:var(--accent) !important;color:#fff !important;border:0 !important}
+.res-group{border-top:1px solid var(--hair)}
+.res-group:last-child{border-bottom:1px solid var(--hair)}
+.res-group summary{display:flex;align-items:center;gap:8px;padding:11px 2px;cursor:pointer;list-style:none;font-weight:600;font-size:15px;color:var(--text)}
+.res-group summary::-webkit-details-marker{display:none}
+.res-group summary::after{content:"";margin-left:auto;width:8px;height:8px;border-right:2px solid var(--text-2);border-bottom:2px solid var(--text-2);transform:rotate(45deg);transition:transform .2s}
+.res-group[open] summary::after{transform:rotate(-135deg)}
+.res-count{font-size:12px;font-weight:600;color:var(--text-2);background:var(--surface-2);border-radius:999px;padding:1px 8px}
+.res-group-links{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:2px 0 14px}
+.res-group-links .res-link{white-space:normal;text-align:left}
 
 /* ---------- dialogs: editor, tutor, flashcards, test maker, print pickers ---------- */
 .modal-overlay,.tr-overlay,.fc-overlay,.tg-overlay,.pt-overlay{background:rgba(0,0,0,.32) !important;backdrop-filter:saturate(180%) blur(18px) !important;-webkit-backdrop-filter:saturate(180%) blur(18px) !important}
@@ -3137,8 +3146,87 @@ tbody tr:hover{background:color-mix(in srgb,var(--accent) 5%,var(--surface)) !im
         <h3>Quizlet</h3>
         <p>Flashcard sets for CE Latin vocabulary, organised by level.</p>
         <div class="res-links" id="quizletLinks">
-          <a class="res-link" href="https://quizlet.com/gb/1243374171/ce-latin-l1-all-verbs-vocab-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">Level 1: all verbs vocab</a>
-          <a class="res-link" href="https://quizlet.com/gb/1243374216/ce-latin-l1-all-verbs-present-tense-conjugated-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">Level 1: all verbs, present tense conjugated</a>
+          <details class="res-group">
+            <summary>Level 1: nouns <span class="res-count">12</span></summary>
+            <div class="res-group-links">
+              <a class="res-link" href="https://quizlet.com/gb/1243366242/ce-latin-l1-1st-declension-nouns-vocab-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">1st declension: vocab</a>
+              <a class="res-link" href="https://quizlet.com/gb/1243366459/ce-latin-l1-1st-declension-nouns-case-endings-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">1st declension: case endings</a>
+              <a class="res-link" href="https://quizlet.com/gb/1243369800/ce-latin-l1-1st-declension-nouns-declined-forms-vocab-and-cases-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">1st declension: declined forms</a>
+              <a class="res-link" href="https://quizlet.com/gb/1243372503/ce-latin-l1-2nd-declension-masculine-nouns-vocab-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">2nd declension masculine: vocab</a>
+              <a class="res-link" href="https://quizlet.com/gb/1243372996/ce-latin-l1-2nd-declension-masculine-nouns-case-endings-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">2nd declension masculine: case endings</a>
+              <a class="res-link" href="https://quizlet.com/gb/1243372558/ce-latin-l1-2nd-declension-masculine-nouns-declined-forms-vocab-and-cases-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">2nd declension masculine: declined forms</a>
+              <a class="res-link" href="https://quizlet.com/gb/1243373160/ce-latin-l1-2nd-declension-neuter-nouns-vocab-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">2nd declension neuter: vocab</a>
+              <a class="res-link" href="https://quizlet.com/gb/1243373206/ce-latin-l1-2nd-declension-neuter-nouns-case-endings-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">2nd declension neuter: case endings</a>
+              <a class="res-link" href="https://quizlet.com/gb/1243373349/ce-latin-l1-2nd-declension-neuter-nouns-declined-forms-vocab-and-cases-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">2nd declension neuter: declined forms</a>
+              <a class="res-link" href="https://quizlet.com/gb/1243373415/ce-latin-l1-all-nouns-vocab-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">All nouns: vocab</a>
+              <a class="res-link" href="https://quizlet.com/gb/1243373452/ce-latin-l1-all-nouns-declined-forms-vocab-and-cases-part-1-of-2-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">All nouns: declined forms (part 1 of 2)</a>
+              <a class="res-link" href="https://quizlet.com/gb/1246082442/ce-latin-l1-all-nouns-declined-forms-vocab-and-cases-part-2-of-2-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">All nouns: declined forms (part 2 of 2)</a>
+            </div>
+          </details>
+          <details class="res-group">
+            <summary>Level 1: verb vocab <span class="res-count">6</span></summary>
+            <div class="res-group-links">
+              <a class="res-link" href="https://quizlet.com/gb/1243373549/ce-latin-l1-1st-conjugation-verbs-vocab-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">1st conjugation: vocab</a>
+              <a class="res-link" href="https://quizlet.com/gb/1243373610/ce-latin-l1-2nd-conjugation-verbs-vocab-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">2nd conjugation: vocab</a>
+              <a class="res-link" href="https://quizlet.com/gb/1243373677/ce-latin-l1-3rd-conjugation-verbs-vocab-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">3rd conjugation: vocab</a>
+              <a class="res-link" href="https://quizlet.com/gb/1243373727/ce-latin-l1-4th-conjugation-verbs-vocab-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">4th conjugation: vocab</a>
+              <a class="res-link" href="https://quizlet.com/gb/1243373775/ce-latin-l1-mixed-conjugation-verbs-vocab-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">Mixed conjugation: vocab</a>
+              <a class="res-link" href="https://quizlet.com/gb/1243374171/ce-latin-l1-all-verbs-vocab-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">All verbs: vocab</a>
+            </div>
+          </details>
+          <details class="res-group">
+            <summary>Level 1: present tense <span class="res-count">7</span></summary>
+            <div class="res-group-links">
+              <a class="res-link" href="https://quizlet.com/gb/1243373813/ce-latin-l1-present-tense-endings-all-conjugations-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">Present tense endings (all conjugations)</a>
+              <a class="res-link" href="https://quizlet.com/gb/1243373893/ce-latin-l1-1st-conjugation-verbs-present-tense-conjugated-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">1st conjugation: present tense</a>
+              <a class="res-link" href="https://quizlet.com/gb/1243373941/ce-latin-l1-2nd-conjugation-verbs-present-tense-conjugated-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">2nd conjugation: present tense</a>
+              <a class="res-link" href="https://quizlet.com/gb/1243374001/ce-latin-l1-3rd-conjugation-verbs-present-tense-conjugated-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">3rd conjugation: present tense</a>
+              <a class="res-link" href="https://quizlet.com/gb/1243374067/ce-latin-l1-4th-conjugation-verbs-present-tense-conjugated-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">4th conjugation: present tense</a>
+              <a class="res-link" href="https://quizlet.com/gb/1243374116/ce-latin-l1-mixed-conjugation-verbs-present-tense-conjugated-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">Mixed conjugation: present tense</a>
+              <a class="res-link" href="https://quizlet.com/gb/1243374216/ce-latin-l1-all-verbs-present-tense-conjugated-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">All verbs: present tense</a>
+            </div>
+          </details>
+          <details class="res-group">
+            <summary>Level 1: imperfect tense <span class="res-count">2</span></summary>
+            <div class="res-group-links">
+              <a class="res-link" href="https://quizlet.com/gb/1243374379/ce-latin-l1-imperfect-tense-endings-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">Imperfect tense endings</a>
+              <a class="res-link" href="https://quizlet.com/gb/1243374458/ce-latin-l1-all-verbs-imperfect-tense-conjugated-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">All verbs: imperfect tense</a>
+            </div>
+          </details>
+          <details class="res-group">
+            <summary>Level 1: perfect tense <span class="res-count">7</span></summary>
+            <div class="res-group-links">
+              <a class="res-link" href="https://quizlet.com/gb/1243374510/ce-latin-l1-perfect-tense-endings-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">Perfect tense endings</a>
+              <a class="res-link" href="https://quizlet.com/gb/1246079710/ce-latin-l1-1st-conjugation-verbs-perfect-tense-conjugated-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">1st conjugation: perfect tense</a>
+              <a class="res-link" href="https://quizlet.com/gb/1246079802/ce-latin-l1-2nd-conjugation-verbs-perfect-tense-conjugated-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">2nd conjugation: perfect tense</a>
+              <a class="res-link" href="https://quizlet.com/gb/1246079889/ce-latin-l1-3rd-conjugation-verbs-perfect-tense-conjugated-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">3rd conjugation: perfect tense</a>
+              <a class="res-link" href="https://quizlet.com/gb/1246079979/ce-latin-l1-4th-conjugation-verbs-perfect-tense-conjugated-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">4th conjugation: perfect tense</a>
+              <a class="res-link" href="https://quizlet.com/gb/1246080062/ce-latin-l1-mixed-conjugation-verbs-perfect-tense-conjugated-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">Mixed conjugation: perfect tense</a>
+              <a class="res-link" href="https://quizlet.com/gb/1246080150/ce-latin-l1-all-verbs-perfect-tense-conjugated-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">All verbs: perfect tense</a>
+            </div>
+          </details>
+          <details class="res-group">
+            <summary>Level 1: sum, absum, adsum <span class="res-count">7</span></summary>
+            <div class="res-group-links">
+              <a class="res-link" href="https://quizlet.com/gb/1246080451/ce-latin-l1-irregular-verbs-sum-absum-adsum-vocab-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">sum, absum, adsum: vocab</a>
+              <a class="res-link" href="https://quizlet.com/gb/1246080534/ce-latin-l1-irregular-verb-sum-present-imperfect-and-perfect-conjugated-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">sum: present, imperfect and perfect</a>
+              <a class="res-link" href="https://quizlet.com/gb/1246080618/ce-latin-l1-irregular-verb-absum-present-imperfect-and-perfect-conjugated-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">absum: present, imperfect and perfect</a>
+              <a class="res-link" href="https://quizlet.com/gb/1246080706/ce-latin-l1-irregular-verb-adsum-present-imperfect-and-perfect-conjugated-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">adsum: present, imperfect and perfect</a>
+              <a class="res-link" href="https://quizlet.com/gb/1246080821/ce-latin-l1-irregular-verbs-sum-absum-adsum-present-tense-conjugated-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">sum, absum, adsum: present tense</a>
+              <a class="res-link" href="https://quizlet.com/gb/1246080891/ce-latin-l1-irregular-verbs-sum-absum-adsum-imperfect-tense-conjugated-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">sum, absum, adsum: imperfect tense</a>
+              <a class="res-link" href="https://quizlet.com/gb/1246081008/ce-latin-l1-irregular-verbs-sum-absum-adsum-perfect-tense-conjugated-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">sum, absum, adsum: perfect tense</a>
+            </div>
+          </details>
+          <details class="res-group">
+            <summary>Level 1: other words <span class="res-count">5</span></summary>
+            <div class="res-group-links">
+              <a class="res-link" href="https://quizlet.com/gb/1243374272/ce-latin-l1-prepositions-vocab-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">Prepositions: vocab</a>
+              <a class="res-link" href="https://quizlet.com/gb/1243374321/ce-latin-l1-prepositions-accusative-or-ablative-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">Prepositions: accusative or ablative?</a>
+              <a class="res-link" href="https://quizlet.com/gb/1246080254/ce-latin-l1-adjectives-vocab-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">Adjectives: vocab</a>
+              <a class="res-link" href="https://quizlet.com/gb/1246080336/ce-latin-l1-adverbs-vocab-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">Adverbs: vocab</a>
+              <a class="res-link" href="https://quizlet.com/gb/1246081108/ce-latin-l1-other-words-vocab-pronouns-conjunctions-question-words-numbers-flash-cards/?i=4bjn23&amp;x=1jqt" target="_blank" rel="noopener">Other words: pronouns, conjunctions, question words, numbers</a>
+            </div>
+          </details>
         </div>
       </div>
     </div>
