@@ -2326,9 +2326,9 @@ tbody tr:hover{background:color-mix(in srgb,var(--accent) 5%,var(--surface)) !im
 .res-group:last-child{border-bottom:1px solid var(--hair)}
 .res-group summary{display:flex;align-items:center;gap:8px;padding:11px 2px;cursor:pointer;list-style:none;font-weight:600;font-size:15px;color:var(--text)}
 .res-group summary::-webkit-details-marker{display:none}
-.res-group summary::after{content:"";margin-left:auto;width:8px;height:8px;border-right:2px solid var(--text-2);border-bottom:2px solid var(--text-2);transform:rotate(45deg);transition:transform .2s}
+.res-group summary::after{content:"";flex-shrink:0;margin-left:auto;width:8px;height:8px;border-right:2px solid var(--text-2);border-bottom:2px solid var(--text-2);transform:rotate(45deg);transition:transform .2s}
 .res-group[open] summary::after{transform:rotate(-135deg)}
-.res-count{font-size:12px;font-weight:600;color:var(--text-2);background:var(--surface-2);border-radius:999px;padding:1px 8px}
+.res-count{flex-shrink:0;font-size:12px;font-weight:600;color:var(--text-2);background:var(--surface-2);border-radius:999px;padding:1px 8px}
 .res-group-links{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:2px 0 14px}
 .res-group-links .res-link{white-space:normal;text-align:left}
 
@@ -3237,15 +3237,113 @@ tbody tr:hover{background:color-mix(in srgb,var(--accent) 5%,var(--surface)) !im
         <h3>Wordwall</h3>
         <p>Interactive games and activities for Latin vocabulary and grammar.</p>
         <div class="res-links" id="wordwallLinks">
-          <a class="res-link" href="https://wordwall.net/resource/67061919?wwmethod=link&amp;wwref=hy4idxe2d7angpyphibd" target="_blank" rel="noopener">Prepositions (match up)</a>
-          <a class="res-link" href="https://wordwall.net/resource/83071797?wwmethod=link&amp;wwref=jauc6tzvr2evwnj15n2j" target="_blank" rel="noopener">Prepositions and 1st declension nouns (match up)</a>
-          <a class="res-link" href="https://wordwall.net/resource/83484915?wwmethod=link&amp;wwref=m8zqqp3wtm3b2plkzlue" target="_blank" rel="noopener">2nd declension -us nouns and prepositions (match up)</a>
-          <a class="res-link" href="https://wordwall.net/resource/77519544?wwmethod=link&amp;wwref=qe4whvc48s6v1rlb96jw" target="_blank" rel="noopener">2nd declension neuter nouns (match up)</a>
-          <a class="res-link" href="https://wordwall.net/resource/72542359?wwmethod=link&amp;wwref=3f6trs47m6mperdszt28" target="_blank" rel="noopener">Present or imperfect tense? (group sort)</a>
-          <a class="res-link" href="https://wordwall.net/resource/89373654?wwmethod=link&amp;wwref=x365eecmnvg1n348fxib" target="_blank" rel="noopener">Present and imperfect: 3rd person plural (match up)</a>
-          <a class="res-link" href="https://wordwall.net/resource/74554911?wwmethod=link&amp;wwref=sts87ytk5vqhm84wkz0i" target="_blank" rel="noopener">Present, imperfect and perfect: 3rd conjugation (group sort)</a>
-          <a class="res-link" href="https://wordwall.net/resource/82473734?wwmethod=link&amp;wwref=or999mfq7n7wizx02owq" target="_blank" rel="noopener">Three tenses: laboro and maneo (group sort)</a>
-          <a class="res-link" href="https://wordwall.net/resource/82428850?wwmethod=link&amp;wwref=kw6czxefj33ls160sy7h" target="_blank" rel="noopener">Three tenses: 1st and 2nd conjugations (group sort)</a>
+          <details class="res-group">
+            <summary>Getting started <span class="res-count">29</span></summary>
+            <div class="res-group-links">
+              <a class="res-link" href="https://wordwall.net/resource/126200552" target="_blank" rel="noopener">My first 11 Latin verbs (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200550" target="_blank" rel="noopener">porto: present tense (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200566" target="_blank" rel="noopener">sum: present tense (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200525" target="_blank" rel="noopener">sum: present tense matching (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200564" target="_blank" rel="noopener">sum with singular and plural nouns (whack-a-mole)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200547" target="_blank" rel="noopener">amo-type verb search (wordsearch)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200537" target="_blank" rel="noopener">2nd conjugation: the &quot;e&quot; verbs (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200532" target="_blank" rel="noopener">1st and 2nd conjugation verb sort (group sort)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200511" target="_blank" rel="noopener">1st or 2nd conjugation? (group sort)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200505" target="_blank" rel="noopener">habito (1) or habeo (2)? (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200164" target="_blank" rel="noopener">habito (1): present tense (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200154" target="_blank" rel="noopener">habeo (2): present tense (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200544" target="_blank" rel="noopener">Vocab box 10: 3rd and 4th conjugation verbs (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200515" target="_blank" rel="noopener">Singular and plural nouns (nominative, 1st declension) (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199703" target="_blank" rel="noopener">Nouns: singular and plural, subject and object (group sort)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199673" target="_blank" rel="noopener">Year 5 nouns ch. 12: singular and plural, subject, singular object (group sort)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200554" target="_blank" rel="noopener">Subject and object matching: 1st declension (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199680" target="_blank" rel="noopener">Subject-object-verb word order practice (unjumble)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200542" target="_blank" rel="noopener">Nom, voc, acc, gen matching: 1st declension (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200530" target="_blank" rel="noopener">Nom, voc, acc, gen, dat matching: 1st declension (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199654" target="_blank" rel="noopener">1st declension datives (singular or plural?) (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199646" target="_blank" rel="noopener">Dative sentences (1st declension), singular subject (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199618" target="_blank" rel="noopener">Dative sentences (1st declension), plural subjects (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199526" target="_blank" rel="noopener">Noun endings: puella, servus (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200518" target="_blank" rel="noopener">Girls, farmers, see? crossword (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199662" target="_blank" rel="noopener">Adverbs and conjunctions (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200557" target="_blank" rel="noopener">Disce 1A (balloon pop)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200562" target="_blank" rel="noopener">Vocab challenge round 14 (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200521" target="_blank" rel="noopener">Year 5 vocab practice, December 2 (match up)</a>
+            </div>
+          </details>
+          <details class="res-group">
+            <summary>Level 1: nouns, cases and prepositions <span class="res-count">15</span></summary>
+            <div class="res-group-links">
+              <a class="res-link" href="https://wordwall.net/resource/126199958" target="_blank" rel="noopener">Latin noun cases and uses (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199834" target="_blank" rel="noopener">Cases and uses (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199779" target="_blank" rel="noopener">The girl and the horse: use of cases in English (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199817" target="_blank" rel="noopener">Cloze: Marcus and his cases (complete the sentence)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199912" target="_blank" rel="noopener">1st declension noun endings (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199730" target="_blank" rel="noopener">2nd declension masculine -us nouns (crossword)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199855" target="_blank" rel="noopener">1st and 2nd noun declensions (group sort)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199790" target="_blank" rel="noopener">2nd declension neuter nouns (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199846" target="_blank" rel="noopener">Nominative and accusative, singular and plural (whack-a-mole)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200567" target="_blank" rel="noopener">Vocative and genitive crossword: 1st and 2nd declension (crossword)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199825" target="_blank" rel="noopener">Prepositions (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199348" target="_blank" rel="noopener">Prepositions and 1st declension nouns (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199746" target="_blank" rel="noopener">2nd declension -us nouns and prepositions (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199607" target="_blank" rel="noopener">Prepositions in short sentences (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199688" target="_blank" rel="noopener">Pronouns (match up)</a>
+            </div>
+          </details>
+          <details class="res-group">
+            <summary>Level 1: verbs and tenses <span class="res-count">10</span></summary>
+            <div class="res-group-links">
+              <a class="res-link" href="https://wordwall.net/resource/126199935" target="_blank" rel="noopener">Irregular verb sum: present tense (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199944" target="_blank" rel="noopener">Regular imperfect tense endings (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199808" target="_blank" rel="noopener">Present or imperfect tense? (group sort)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199740" target="_blank" rel="noopener">Present and imperfect: 3rd person plural (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199866" target="_blank" rel="noopener">Present, imperfect, perfect sorting: English and Latin (group sort)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199799" target="_blank" rel="noopener">Present, imperfect and perfect: 3rd conjugation (group sort)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199761" target="_blank" rel="noopener">Three tenses: laboro and maneo (group sort)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199770" target="_blank" rel="noopener">Three tenses: 1st and 2nd conjugations (group sort)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199902" target="_blank" rel="noopener">Infinitives 53.3 (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199696" target="_blank" rel="noopener">Infinitives and main verbs (match up)</a>
+            </div>
+          </details>
+          <details class="res-group">
+            <summary>Level 1: vocab and sentences <span class="res-count">5</span></summary>
+            <div class="res-group-links">
+              <a class="res-link" href="https://wordwall.net/resource/126199897" target="_blank" rel="noopener">Common adjectives (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199924" target="_blank" rel="noopener">Common mistakes in vocab (whack-a-mole)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199713" target="_blank" rel="noopener">Vocab 24 and 25 (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199878" target="_blank" rel="noopener">English to Latin sentence practice (complete the sentence)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199889" target="_blank" rel="noopener">Passage introduction cloze (complete the sentence)</a>
+            </div>
+          </details>
+          <details class="res-group">
+            <summary>Levels 2 and 3 <span class="res-count">15</span></summary>
+            <div class="res-group-links">
+              <a class="res-link" href="https://wordwall.net/resource/126200095" target="_blank" rel="noopener">Latin noun cases and uses (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200033" target="_blank" rel="noopener">3rd declension nouns (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200047" target="_blank" rel="noopener">1st, 2nd and 3rd noun declensions (group sort)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200002" target="_blank" rel="noopener">Which declension? (Level 3) (group sort)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200070" target="_blank" rel="noopener">Level 2 adjectives (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200059" target="_blank" rel="noopener">Regular comparative and superlative adjectives (group sort)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200113" target="_blank" rel="noopener">Irregular comparative and superlative adjectives (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200106" target="_blank" rel="noopener">Level 2 and 3 prepositions (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199973" target="_blank" rel="noopener">Past tenses (Level 2) (group sort)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199987" target="_blank" rel="noopener">Which tense? (Level 2) (group sort)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199993" target="_blank" rel="noopener">Which tense? (Level 3) (group sort)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200015" target="_blank" rel="noopener">4 principal parts (group sort)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200086" target="_blank" rel="noopener">Present and imperfect passive: amo (match up)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200024" target="_blank" rel="noopener">Present and imperfect, active and passive (group sort)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126199982" target="_blank" rel="noopener">Present passive and 5 active tenses: porto (word magnets)</a>
+            </div>
+          </details>
+          <details class="res-group">
+            <summary>Mythology: the Trojan War <span class="res-count">3</span></summary>
+            <div class="res-group-links">
+              <a class="res-link" href="https://wordwall.net/resource/126200130" target="_blank" rel="noopener">How and why it started (quiz)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200142" target="_blank" rel="noopener">Places, gods, Greeks and Trojans (Roman spellings) (group sort)</a>
+              <a class="res-link" href="https://wordwall.net/resource/126200120" target="_blank" rel="noopener">Key events (whack-a-mole)</a>
+            </div>
+          </details>
         </div>
       </div>
     </div>
@@ -3256,7 +3354,7 @@ tbody tr:hover{background:color-mix(in srgb,var(--accent) 5%,var(--surface)) !im
         <h3>Other Resources</h3>
         <p>Additional practice materials and reference guides.</p>
         <div class="res-links" id="otherLinks">
-          <span class="res-placeholder">Links coming soon — check back shortly.</span>
+          <a class="res-link" href="https://learningtoolsje.co.uk" target="_blank" rel="noopener">Mr Easton's Learning Tools</a>
         </div>
       </div>
     </div>
